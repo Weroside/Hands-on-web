@@ -21,6 +21,8 @@ npm.cmd run dev
 
 API ada di `http://localhost:8000`, Swagger UI di `http://localhost:8000/docs`, dan KRS di `http://localhost:3000`.
 
+[Bukti pengujian dan catatan Console](docs/README.md)
+
 ## Bagian 1 — Mengenal FastAPI dan server pertama
 
 1. Server dijalankan dari [starter/main.py](starter/main.py). Route `GET /` mengembalikan pesan untuk mengecek apakah API aktif.

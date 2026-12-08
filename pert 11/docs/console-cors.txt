@@ -1,0 +1,9 @@
+Console Chrome saat memuat http://localhost:3000
+
+Sebelum CORS
+Access to fetch at 'http://localhost:8000/matkul' from origin 'http://localhost:3000' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.
+Failed to load resource: net::ERR_FAILED
+TypeError: Failed to fetch
+
+Sesudah CORS
+Tidak ada pesan error di Console saat daftar berhasil dimuat.

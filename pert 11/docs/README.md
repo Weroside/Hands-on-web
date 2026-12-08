@@ -13,4 +13,4 @@ FastAPI dijalankan di port 8000 dan halaman KRS di port 3000.
 | [Tambah mata kuliah](06-krs-tambah-201.jpeg) | Mata kuliah Dasar Web tampil di daftar setelah formulir dikirim dengan SKS 3. |
 | [Kode tidak ditemukan](08-detail-tidak-ditemukan.jpeg) | API mengembalikan pesan `Mata kuliah tidak ditemukan` untuk kode `IF25-99999`. |
 
-Bukti sebelum dan sesudah CORS diambil dari halaman KRS. Chrome DevTools tidak terbuka saat pengujian, sehingga tangkapan layar Console belum tersedia.
+Saat CORS dinonaktifkan sementara, Chrome mencatat bahwa respons tidak memiliki header `Access-Control-Allow-Origin`, lalu `fetch` gagal. Setelah CORS diaktifkan kembali, daftar muncul tanpa pesan error di Console. Lihat [catatan Console](console-cors.txt).
