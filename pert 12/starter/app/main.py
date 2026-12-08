@@ -8,15 +8,17 @@ from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
 from .database import get_db
+from .koleksi import router as koleksi_router
 from .models import Matkul
 
 app = FastAPI(title="API KRS dengan PostgreSQL")
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000"],
+    allow_origins=["http://localhost:3000", "http://localhost:5173"],
     allow_methods=["GET", "POST", "PUT", "DELETE"],
     allow_headers=["Content-Type"],
 )
+app.include_router(koleksi_router)
 
 DB = Annotated[Session, Depends(get_db)]
 
