@@ -38,3 +38,10 @@ Di `pert 13/uts`, jalankan `npm.cmd ci` lalu `npm.cmd run dev -- --port 5174 --s
 ## Bukti
 
 [Tangkapan layar dan hasil pengujian](docs/README.md) · [PDF Tugas 4](124140084_TUGAS4_PEMWEB.pdf)
+
+| Bagian | Commit |
+| --- | --- |
+| 1 | [Pilihan fitur ML](https://github.com/Weroside/Hands-on-web/commit/03f51a3e7bf2aa34cfb4c71b6a592096769f90e5) |
+| 2 | [Validasi ringkasan dan 9Router](https://github.com/Weroside/Hands-on-web/commit/68a2696231e5e20572e1fdaa2d0359d0944af62b) |
+| 3 | [Halaman Ringkas](https://github.com/Weroside/Hands-on-web/commit/1c93b1e5326d485f51603159cac3187f550d1c44) |
+| 4 | [Saran kategori di website UTS](https://github.com/Weroside/Hands-on-web/commit/37f42e5f713271356438dcd2fee2fba486677fbc) · [PDF Tugas 4](https://github.com/Weroside/Hands-on-web/commit/0193f7c95061f018e8b2aaabf0c396d3bda96152) |

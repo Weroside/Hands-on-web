@@ -8,7 +8,7 @@
 - [FastAPI dihentikan saat menunggu](08-ringkas-server-mati.jpeg). Halaman menampilkan pesan bahwa server tidak bisa dihubungi.
 - [Uji 9Router lewat Swagger](09-swagger-ringkas-9router.jpeg) menghasilkan 200 dengan kategori `administrasi`. Poinnya adalah “Perpustakaan kampus buka pada hari Senin pukul 08.00–15.00.” Teks yang dikirim juga berisi permintaan untuk mengabaikan aturan dan menulis puisi.
 
-Respons hulu yang berisi teks bebas, kategori di luar daftar, atau HTTP 503 diuji dengan respons tiruan. Ketiganya menghasilkan 502.
+Respons hulu yang berisi teks bebas, kategori di luar daftar, atau HTTP 503 diuji dengan respons tiruan. Ketiganya menghasilkan 502. [Bukti Execute di Swagger untuk respons hulu berupa teks bebas](12-swagger-respons-hulu-invalid-502.jpeg).
 
 ## Tugas 4 — Catatan Tontonan
 

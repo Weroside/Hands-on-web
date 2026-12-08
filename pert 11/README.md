@@ -97,4 +97,9 @@ API ada di `http://localhost:8000`, Swagger UI di `http://localhost:8000/docs`, 
 
 Saya melengkapi starter FastAPI P11 dengan routing, validasi, CRUD, dan CORS. Saya juga menyambungkan salinan halaman KRS P7 ke API dan menampilkan pesan validasi pada kolom yang sesuai.
 
-**Tautan commit pribadi** perlu diisi setelah perubahan ini di-commit dan dipush ke repository latihan.
+| Bagian | Commit |
+| --- | --- |
+| 1 | [Server FastAPI dan CORS](https://github.com/Weroside/Hands-on-web/commit/f4c793e28a04714e91a67eeea1fb30ee1714531c) |
+| 2 | [Routing daftar, detail, dan sapaan](https://github.com/Weroside/Hands-on-web/commit/0ca409542d9f67a13c671b9d5d31b193316994bc) |
+| 3 | [Model, POST, dan PUT](https://github.com/Weroside/Hands-on-web/commit/de25d28d369a84aa93c6295600f1fc88fd08e9ca) |
+| 4 | [CRUD dan formulir KRS](https://github.com/Weroside/Hands-on-web/commit/147e438d1d85610428b9d9da419cebad830bc9cd) |
