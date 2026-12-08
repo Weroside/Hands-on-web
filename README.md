@@ -6,4 +6,7 @@
 | NIM | 124140084 |
 | Kelas | RA |
 
-[Pertemuan 11 — FastAPI dan KRS](pert%2011/README.md)
+| Pertemuan | Materi | Bukti |
+| --- | --- | --- |
+| 11 | [FastAPI dan KRS](pert%2011/README.md) | [Tangkapan layar dan catatan Console](pert%2011/docs/README.md) |
+| 12 | [PostgreSQL, SQLAlchemy, Alembic, dan website UTS](pert%2012/README.md) | [Tangkapan layar](pert%2012/docs/README.md) · [PDF Tugas 3](pert%2012/124140084_TUGAS3_PEMWEB.pdf) |
