@@ -1,6 +1,6 @@
 from alembic import context
 
-from app import models
+from app import koleksi_models, models
 from app.database import Base, engine
 
 target_metadata = Base.metadata
