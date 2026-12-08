@@ -1,0 +1,22 @@
+.formulir { display: flex; flex-direction: column; gap: .5rem; max-width: 480px; }
+.formulir label { margin-top: .75rem; font-weight: bold; }
+.formulir button { align-self: flex-start; margin-top: 1rem; }
+@media (max-width: 480px) { .formulir button { align-self: stretch; } }
+.formulir .saran-kategori {
+  display: grid;
+  justify-items: start;
+  gap: 8px;
+  padding: 12px;
+  margin: 4px 0;
+}
+
+.saran-kategori textarea {
+  width: 100%;
+  resize: vertical;
+  padding: 8px;
+  font: inherit;
+}
+
+.saran-kategori label {
+  display: block;
+}
