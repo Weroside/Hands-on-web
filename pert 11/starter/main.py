@@ -1,6 +1,6 @@
 from itertools import count
 
-from fastapi import FastAPI, HTTPException, Query
+from fastapi import FastAPI, HTTPException, Query, Response
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
@@ -77,3 +77,9 @@ async def ubah_matkul(kode: str, matkul: MatkulIn):
     data_baru = {"id": DATA[indeks]["id"], **matkul.model_dump()}
     DATA[indeks] = data_baru
     return data_baru
+
+
+@app.delete("/matkul/{kode}", status_code=204)
+async def hapus_matkul(kode: str):
+    DATA.pop(cari_indeks(kode))
+    return Response(status_code=204)
